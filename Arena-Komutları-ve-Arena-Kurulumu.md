@@ -14,4 +14,4 @@
 1. ``/arena oluştur <arena ismi>`` komutunu kullanarak boş bir arena oluşturun.
 2. ``/arena p1 <arena ismi>`` komutunu kullanarak 1. oyuncunun başlangıç noktasını belirleyin.
 3. ``/arena p2 <arena ismi>`` komutunu kullanarak 2. oyuncunun başlangıç noktasını belirleyin.
-4. Arena hazır duruma geldi. <br> ``arenas.yml`` dosyasından veya /arena bilgi <arena ismi> komutu verileri görebilirsiniz. <br> Eğer başlangıç noktalarını değiştirmek isterseniz, komutları tekrar kullanmanız yeterli.
+4. Arena hazır duruma geldi. <br> ``arenas.yml`` dosyasından veya /arena bilgi <arena ismi> komutu ile verileri görebilirsiniz. <br> Eğer başlangıç noktalarını değiştirmek isterseniz, komutları tekrar kullanmanız yeterli.
