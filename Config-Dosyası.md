@@ -1,0 +1,78 @@
+# Config Dosyası
+Config dosyası, eklenti çalışırken kullanılan her ayarı içerir ve tamamen düzenlenebilir. Herhangi bir bozulma durumunda, dosyayı silip sunucuyu yeniden başlatırsanız, dosya yeniden oluşacaktır.
+
+## Ayar isimleri neden İngilizce?
+Bir geliştirici alışkanlığı.
+
+# Ayarlar
+
+## language
+Eklenti farklı bir dile çevrilmişse ve ``bDuels/languages`` klasöründe farklı bir dil dosyası bulunuyorsa, o dosyanın dilini buraya yazarak, çevrilmiş dili kullanabilirsiniz.<br>
+Örnek: ``bDuels/languages/language_en.yml`` şeklinde bir dosya var ise, config dosyasındaki ``language`` ayarını ``en`` yaparak, o dosyanın içeriğini diliniz olarak kullanabilirsiniz.
+
+## custom-placeholders:
+Burada oluşturduğunuz placeholderleri bDuels'in her yerinde kullanabilirsiniz. (``%<placeholder adı>%``)<br>
+Bu placeholderleri, PlaceholderAPI aracılığı ile başka eklentilerde de kullanabilirsiniz. (``%bduels_custom_<placeholder adı>%``)<br>
+Kendi placeholderinizi oluşturmak için: ``'placeholder_adı': 'placeholder içeriği'``
+
+## database
+Burada MySQL veritabanı bilgilerinizi doldurabilirsiniz. Eğer ``enabled: true`` değilse bDuels istatistik tutmayacaktır. İstatistikler sunucu her yeniden başladığında sıfırlanacaktır.
+
+## titles
+Title olarak yollanan mesajların ekstra ayarlarını buradan yapabilirsiniz.<br>
+Buradaki tüm ayarlar tick bazındadır. (20 tick = 1 saniye) 
+
+### fade-in
+Titlenin oyuncunun ekranına giriş süresi.
+### stay 
+Titlenin oyuncunun ekranında kalma süresi.
+### fade-out
+Titlenin oyuncunun ekranından çıkış süresi.
+
+## in-game-settings
+
+### Modlar
+**ONLY_WITH_PERMISSION**: Bu modu yazdığınızda, işlemi sadece yetkisi olan kişiler yapabilir.<br>
+**EVERYONE**: Bu modu yazdığınızda, işlemi herkes yapabilir.<br>
+**NEVER**: İşlemi kimse yapamaz.<br>
+
+### can-break-blocks
+Maç sırasında oyuncuların blok kırıp kıramayacağını belirler.
+
+### can-place-blocks
+Maç sırasında oyuncuların blok koyup koyamayacağını belirler.
+
+### can-use-command
+Maç sırasında oyuncuların komut kullanıp kullanamayacağını belirler.
+
+### can-drop-item
+Maç sırasında oyuncuların yere eşya atıp atamayacağını belirler.
+
+### can-teleport
+Maç sırasında oyuncuların ender pearl kullanarak ışınlanıp ışınlamayacağını belirler.
+
+## start-countdown
+Maç başlarken kaç saniye geri sayım yapılacağını belirler.
+
+## other-stats-require-permission
+Bir oyuncu /duelstats komutunu kullanarak başka bir oyuncunun istatistiğine bakmak istediğinde, eklentinin, komutu kullanan oyuncunun ``bduels.otherstats`` yetkisine olup olmadığını kontrol etmesini sağlar. <br>
+Özetle: ``true`` olarak kalırsa, bir oyuncu başkasının istatistiğine bakmak istediğinde, ``bduels.otherstats`` yetkisine sahip olması gerekir. <br>
+Eğer ``false`` ise, herkes herkesin istatistiğine bakabilir.
+
+## request-gui-name
+Düello menüsünün ismini belirler.
+
+## request-cancel-item
+Düello menüsünde, düelloyu iptal etmek için kullanılacak olan eşyanın verilerini belirler.
+
+## mid-item
+Düello menüsünün ortasına çizgi olarak çekilecek eşyanın ayarları.
+
+## not-ready-item
+Düello menüsünde, oyuncu hazır değilken gözükecek eşyanın ayarları.
+
+## ready-item
+Düello menüsünde, oyuncu hazırken gözükecek eşyanın ayarları.
+
+## money-bet
+soon
