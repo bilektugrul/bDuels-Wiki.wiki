@@ -9,7 +9,7 @@ Bir geliştirici alışkanlığı.
 1.12.2 için **[buradan](https://jd.andross.fr/1.12.2/org/bukkit/Material.html)**<br>
 1.16.5 için **[buradan](https://jd.andross.fr/1.16.5/org/bukkit/Material.html)**<br>
 1.17 için **[buradan](https://jd.andross.fr/1.17/org/bukkit/Material.html)**<br>
-Son sürüm için **[buradan](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
+Son sürüm için **[buradan](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)**
 
 # Ayarlar
 
