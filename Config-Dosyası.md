@@ -39,7 +39,15 @@ Titlenin oyuncunun ekranından çıkış süresi.
 ## in-game-settings
 
 ### Modlar
-**ONLY_WITH_PERMISSION**: Bu modu yazdığınızda, işlemi sadece yetkisi olan kişiler yapabilir.<br>
+**ONLY_WITH_PERMISSION**: Bu modu yazdığınızda, işlemi sadece yetkisi olan kişiler yapabilir. Gereken yetkiler:
+| İşlem       | Gereken Yetki
+| ----------- | -----------
+| can-break-blocks | bduels.can-break-blocks
+| can-place-blocks | bduels.can-place-blocks
+| can-use-command  | bduels.can-use-command
+| can-drop-item    | bduels.can-drop-item
+| can-teleport     | bduels.can-teleport
+
 **EVERYONE**: Bu modu yazdığınızda, işlemi herkes yapabilir.<br>
 **NEVER**: İşlemi kimse yapamaz.<br>
 
