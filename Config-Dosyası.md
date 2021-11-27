@@ -27,8 +27,8 @@ Burada MySQL veritabanı bilgilerinizi doldurabilirsiniz. Eğer ``enabled: true`
 
 ### database-type
 
-Kullanılacak veri tabanı türünü belirler.
-**FLAT**: Eklentinin klasöründe ``players/<uuid>.yml`` şeklinde dosyalarda oyuncuların istatistiklerini tutar.
+Kullanılacak veri tabanı türünü belirler.<br>
+**FLAT**: Eklentinin klasöründe ``players/<uuid>.yml`` şeklinde dosyalarda oyuncuların istatistiklerini tutar.<br>
 **MYSQL**: ``mysql-settings`` bölümünde belirlediğiniz bilgilere göre MySQL veritabanına bağlanarak istatistikleri orada tutar.
 
 ## titles
