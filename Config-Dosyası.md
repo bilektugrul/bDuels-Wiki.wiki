@@ -17,7 +17,7 @@ Son sürüm için **[buradan](https://hub.spigotmc.org/javadocs/spigot/org/bukki
 Eklenti farklı bir dile çevrilmişse ve ``bDuels/languages`` klasöründe farklı bir dil dosyası bulunuyorsa, o dosyanın dilini buraya yazarak, çevrilmiş dili kullanabilirsiniz.<br>
 Örnek: ``bDuels/languages/language_en.yml`` şeklinde bir dosya var ise, config dosyasındaki ``language`` ayarını ``en`` yaparak, o dosyanın içeriğini diliniz olarak kullanabilirsiniz.
 
-## custom-placeholders:
+## custom-placeholders
 Burada oluşturduğunuz placeholderleri bDuels'in her yerinde kullanabilirsiniz. (``%<placeholder adı>%``)<br>
 Bu placeholderleri, PlaceholderAPI aracılığı ile başka eklentilerde de kullanabilirsiniz. (``%bduels_custom_<placeholder adı>%``)<br>
 Kendi placeholderinizi oluşturmak için: ``'placeholder_adı': 'placeholder içeriği'``
