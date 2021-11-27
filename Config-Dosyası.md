@@ -23,7 +23,13 @@ Bu placeholderleri, PlaceholderAPI aracılığı ile başka eklentilerde de kull
 Kendi placeholderinizi oluşturmak için: ``'placeholder_adı': 'placeholder içeriği'``
 
 ## database
-Burada MySQL veritabanı bilgilerinizi doldurabilirsiniz. Eğer ``enabled: true`` değilse bDuels istatistik tutmayacaktır. İstatistikler sunucu her yeniden başladığında sıfırlanacaktır.
+Burada MySQL veritabanı bilgilerinizi doldurabilirsiniz. Eğer ``enabled: true`` değilse bDuels istatistik tutmayacaktır ve istatistikler sunucu her yeniden başladığında sıfırlanacaktır.
+
+### database-type
+
+Kullanılacak veri tabanı türünü belirler.
+**FLAT**: Eklentinin klasöründe ``players/<uuid>.yml`` şeklinde dosyalarda oyuncuların istatistiklerini tutar.
+**MYSQL**: ``mysql-settings`` bölümünde belirlediğiniz bilgilere göre MySQL veritabanına bağlanarak istatistikleri orada tutar.
 
 ## titles
 Title olarak yollanan mesajların ekstra ayarlarını buradan yapabilirsiniz.<br>
