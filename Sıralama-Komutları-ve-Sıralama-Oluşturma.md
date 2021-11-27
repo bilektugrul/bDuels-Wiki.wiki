@@ -1,4 +1,9 @@
+## Sıralamalar
+
+bDuels eklentisi, tuttuğu her istatistiğin, istediğiniz miktarda farklı sıralamasını oluşturabilir. Sıralamaların çalışması için MySQL kullanmanız gerekmektedir.
+
 ## Komutlar
+
 | Komut      | Komut Açıklaması | Gereken Yetki
 | ----------- | ----------- | -----------  |
 | /leaderboard oluştur &lt;sıralama ismi>  | Girilen isimle boş bir sıralama oluşturur.                          | bduels.leaderboards.admin              
