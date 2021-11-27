@@ -19,6 +19,8 @@
 6. ``/bduels save leaderboards`` komutu ile oluşturduğunuz sıralamayı kaybetmemek için kaydedin.
 7. Sıralamanız hazır duruma geldi.
 
+Yukarıdaki aşamalardan herhangi birini (limit hariç) atlarsanız, sıralamanız çalışmaz.
+
 ## Veri Türleri
 | Veri ID'si      | Veri Açıklaması | Veri Kısa İsmi
 | ----------- | ----------- | -----------  |
