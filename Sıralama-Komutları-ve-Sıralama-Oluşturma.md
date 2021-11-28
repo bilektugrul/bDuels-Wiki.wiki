@@ -8,6 +8,7 @@ bDuels eklentisi, tuttuğu her istatistiğin, istediğiniz miktarda farklı sır
 | ----------- | ----------- | -----------  |
 | /leaderboard oluştur &lt;sıralama ID'si>  | Girilen ID'de boş bir sıralama oluşturur.                          | bduels.leaderboards.admin              
 | /leaderboard sil &lt;sıralama ID'si>      | Girilen ID'de bir sıralama mevcut ise, o sıralamayı siler.         | bduels.leaderboards.admin
+| /leaderboard isim &lt;sıralama ID'si> <yeni sıralama ismi>      | Girilen ID'de bir sıralama mevcut ise, o sıralamanın ismi girilen isimle değiştirir.         | bduels.leaderboards.admin
 | /leaderboard yenile &lt;sıralama ID'si>   | Girilen ID'deki sıralamayı yeniden sıralar.                        | bduels.leaderboards.admin
 | /leaderboard hologram &lt;sıralama ID'si> | Girilen ID'deki sıralamanın hologram lokasyonunu değiştirir.       | bduels.leaderboards.admin
 | /leaderboard limit &lt;sıralama ID'si> <limit>    | Girilen ID'deki sıralamanın sıralayacağı kişi limitini değiştirir. | bduels.leaderboards.admin
