@@ -72,6 +72,10 @@ Maç sırasında oyuncuların yere eşya atıp atamayacağını belirler.
 ### can-teleport
 Maç sırasında oyuncuların ender pearl kullanarak ışınlanıp ışınlamayacağını belirler.
 
+## whitelisted-blocks
+Maç oynarken koyulabilecek ve sonrasında arenadan silinecek olan blokların listesi.<br>
+Bu listedeki blokları arenalarınızda kullanmamalısınız. İlk maç sonrasında yok olacaklardır.
+
 ## start-countdown
 Maç başlarken kaç saniye geri sayım yapılacağını belirler.
 
