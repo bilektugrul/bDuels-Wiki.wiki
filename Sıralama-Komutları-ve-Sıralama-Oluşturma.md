@@ -18,13 +18,14 @@ bDuels eklentisi, tuttuğu her istatistiğin, istediğiniz miktarda farklı sır
 ## Sıralama Oluşturma
 
 1. ``/leaderboard oluştur <sıralama ID'si>`` komutu ile boş bir sıralama oluşturun.
-2. ``/leaderboard limit <sıralama ID'si> <limit>`` komutu ile limiti belirleyin. Eğer kendiniz limit belirlemezseniz, limit 5 olucaktır.
-3. ``/leaderboard veri <sıralama ID'si> <veri kısa ismi>`` komutu ile sıralamanın veri türünü ayarlayın. Veri türlerini aşağıda bulabilirsiniz.
-4. ``/leaderboard type <sıralama ID'si> <ters | düz>`` komutu ile sıralamanın nasıl sıralanacağını belirleyin. Ters yazarsanız küçükten büyüğe, düz yazarsanız büyükten küçüğe sıralanacaktır.
-5. ``/leaderboard yenile <sıralama ID'si>`` komutu ile sıralamayı yenileyin.
-6. ``/bduels save leaderboards`` komutu ile oluşturduğunuz sıralamayı kaybetmemek için kaydedin.
-7. Sıralamanız hazır duruma geldi.
-8. Sıralamanıza ID'sinden farklı bir isim vermek için ``leaderboards.yml`` dosyasını açıp, sıralamanızın bölümünün altındaki ``name`` ayarını değiştirebilirsiniz.
+2. ``/leaderboard isim <sıralama ID'si> <yeni sıralama ismi>`` komutu ile sıralamanıza isim verin.
+3. ``/leaderboard limit <sıralama ID'si> <limit>`` komutu ile limiti belirleyin. Eğer kendiniz limit belirlemezseniz, limit 5 olucaktır.
+4. ``/leaderboard veri <sıralama ID'si> <veri kısa ismi>`` komutu ile sıralamanın veri türünü ayarlayın. Veri türlerini aşağıda bulabilirsiniz.
+5. ``/leaderboard type <sıralama ID'si> <ters | düz>`` komutu ile sıralamanın nasıl sıralanacağını belirleyin. Ters yazarsanız küçükten büyüğe, düz yazarsanız büyükten küçüğe sıralanacaktır.
+6. ``/leaderboard yenile <sıralama ID'si>`` komutu ile sıralamayı yenileyin.
+7. ``/bduels save leaderboards`` komutu ile oluşturduğunuz sıralamayı kaybetmemek için kaydedin.
+8. Sıralamanız hazır duruma geldi.
+9. Sıralamanızın tüm bilgilerini rahatça görmek için ``leaderboards.yml`` dosyasını kontrol edebilirsiniz.
 
 Yukarıdaki aşamalardan herhangi birini (limit hariç) atlarsanız, sıralamanız çalışmaz.
 
