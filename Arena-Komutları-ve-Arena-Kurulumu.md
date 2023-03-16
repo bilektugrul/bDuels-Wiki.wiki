@@ -9,7 +9,7 @@
 | /arena p1 &lt;arena ismi>      | Arenanın 1. oyuncusunun başlangıç noktasını <br> bulunduğunuz lokasyon olarak ayarlar. | bduels.arena.admin
 | /arena p2 &lt;arena ismi>      | Arenanın 2. oyuncusunun başlangıç noktasını <br> bulunduğunuz lokasyon olarak ayarlar. | bduels.arena.admin
 | /arena edge1 &lt;arena ismi>   | Arenanın 1. köşesini <br> bulunduğunuz lokasyon olarak ayarlar. | bduels.arena.admin
-| /arena p2 &lt;arena ismi>      | Arenanın 2. köşesini <br> bulunduğunuz lokasyon olarak ayarlar. | bduels.arena.admin
+| /arena edge2 &lt;arena ismi>      | Arenanın 2. köşesini <br> bulunduğunuz lokasyon olarak ayarlar. | bduels.arena.admin
 
 ## Arena Kurulumu
 
